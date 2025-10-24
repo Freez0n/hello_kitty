@@ -1,0 +1,122 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #ffe6f0;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+.wrapper {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 30px;
+    width: 100%;
+    max-width: 860px;
+}
+
+.side-image {
+    width: 200px;
+    height: 200px;
+    object-fit: contain;
+    flex-shrink: 0;
+}
+
+.container {
+    background-color: white;
+    padding: 32px;
+    border-radius: 16px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.12);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+    flex-shrink: 0;
+}
+
+.form {
+    display: none;
+}
+
+.form.active {
+    display: block;
+}
+
+.form h2 {
+    color: #ff6699;
+    margin-bottom: 24px;
+    font-size: 24px;
+}
+
+.form input {
+    width: 100%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ffc0cb;
+    border-radius: 8px;
+    font-size: 16px;
+}
+
+.form button {
+    width: 100%;
+    padding: 14px;
+    background-color: #ff6699;
+    border: none;
+    border-radius: 8px;
+    color: white;
+    font-weight: bold;
+    font-size: 17px;
+    cursor: pointer;
+    margin-top: 20px;
+    transition: background-color 0.3s;
+}
+
+.form button:hover {
+    background-color: #ff3385;
+}
+
+.toggle-links {
+    margin-top: 20px;
+}
+
+.toggle-links a {
+    color: #ff6699;
+    text-decoration: none;
+    font-size: 16px;
+    display: inline-block;
+    padding: 8px 0;
+}
+
+.toggle-links a:hover {
+    text-decoration: underline;
+}
+
+#loginMessage,
+#registerMessage {
+    margin-top: 16px;
+    font-size: 15px;
+    min-height: 20px;
+}
+
+@media (max-width: 768px) {
+    .wrapper {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    .side-image {
+        width: 160px;
+        height: 160px;
+    }
+
+    .container {
+        max-width: 100%;
+    }
+}
